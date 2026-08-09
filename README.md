@@ -1,5 +1,5 @@
 <div align="center">
-
+<img width="1365" height="570" alt="image" src="https://github.com/user-attachments/assets/7319de25-80d5-4824-9bcc-4a9b67ba8052" />
 </div>
 
 # TechDailyAI - Testing Sandbox
