@@ -2,6 +2,8 @@
 <img width="1365" height="570" alt="image" src="https://github.com/user-attachments/assets/7319de25-80d5-4824-9bcc-4a9b67ba8052" />
 </div>
 
+>Temporary testing repository created to troubleshoot and debug persistent deployment errors.
+
 # TechDailyAI - Testing Sandbox
 
 This repository is strictly used for testing, benchmarking, and prototyping new features before they deploy to production.
