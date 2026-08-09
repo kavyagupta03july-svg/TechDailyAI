@@ -1,0 +1,6 @@
+{
+  "name": "TechDaily AI",
+  "description": "An AI-curated personalized daily tech news feed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
